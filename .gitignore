@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RL training artifacts
+runs/
+checkpoints/
+*.pt
+*.pth
+videos/
+wandb/
+lightning_logs/
+.DS_Store
